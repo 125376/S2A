@@ -1,8 +1,7 @@
 # S2A
 Code repository for our paper: **S2A: Semantic-to-Spatial Alignment for Alignment-Free RGB-T Salient Object Detection**.
 
-📄 Paper:https://arxiv.org/abs/2609.27413
-
+📄 Paper:https://arxiv.org/pdf/2609.27413
 
 ## Method
 
