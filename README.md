@@ -17,16 +17,3 @@ Code repository for our paper: **S2A: Semantic-to-Spatial Alignment for Alignmen
 🧩 Model checkpoints:https://pan.baidu.com/s/1I5ztU4q_OJqcKIhj-rf-PA 提取码: LJXH 
 
 
-## Usage
-
-### Requirements
-- Prepare standard RGB-T SOD datasets for training and testing.
-- Download the pretrained backbone parameters.
-- Organize dataset and pretrained model directories.
-- Create directories for experiments and checkpoints.
-- Install PyTorch via `conda`: `torch==1.12.0`, `torchvision==0.13.0`
-- Install other packages:
-  ```bash
-  pip install -r requirements.txt
-
-
