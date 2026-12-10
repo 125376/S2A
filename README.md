@@ -13,6 +13,7 @@ Code repository for our paper: **S2A: Semantic-to-Spatial Alignment for Alignmen
 ## Results
 
 📌 Predicted saliency maps (ours):https://pan.baidu.com/s/1F0vsEdfk2LPweYIigwICHQ 提取码: YLGY 
+
 🧩 Model checkpoints:https://pan.baidu.com/s/1I5ztU4q_OJqcKIhj-rf-PA 提取码: LJXH 
 
 
