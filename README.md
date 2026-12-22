@@ -40,3 +40,12 @@ Code repository for our paper: **S2A: Semantic-to-Spatial Alignment for Alignmen
 
 7. 🔧 Configure the dataset paths and pretrained weight
    path in `options.py`.
+
+
+
+## Acknowledgement
+
+We gratefully acknowledge the following open-source projects
+for their valuable resources:
+
+- [Matlab-based Evaluation](https://github.com/jiwei0921/Saliency-Evaluation-Toolbox)
