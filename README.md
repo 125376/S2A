@@ -17,3 +17,26 @@ Code repository for our paper: **S2A: Semantic-to-Spatial Alignment for Alignmen
 🧩 Model checkpoints:https://pan.baidu.com/s/1I5ztU4q_OJqcKIhj-rf-PA 提取码: LJXH 
 
 
+### Requirements
+
+1. 📦 Download the RGB-T SOD datasets:
+   - Training: UVT20K (training split).
+   - Testing: UVT20K (test split), UVT2000, un-VT5000,
+     un-VT1000, and un-VT821.
+
+2. 🧠 Download the pretrained Swin-B backbone weights
+   (ImageNet-22K, 384 × 384 resolution).
+
+3. 📁 Organize the datasets and pretrained weights in
+   their corresponding directories.
+
+4. 🗂️ Create directories for model checkpoints,
+   training logs, and prediction maps.
+
+5. 🧪 Install PyTorch and Torchvision with CUDA support.
+
+6. 📦 Install the remaining dependencies:
+   `pip install -r requirements.txt`.
+
+7. 🔧 Configure the dataset paths and pretrained weight
+   path in `options.py`.
